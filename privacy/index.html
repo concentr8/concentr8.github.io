@@ -48,7 +48,9 @@ If something here is unclear, write to <a href="mailto:jonas.juchelka@gmail.com"
 <ul>
 <li>If you sign in with Google: your Google account ID, your email address and your name, so we can recognize you next time and fill in your profile. We do not use your Google profile picture.</li>
 <li>If you connect your Google Calendar: an encrypted access key (a refresh token) and which calendars you picked, at most three.</li>
-<li>If you set up the morning phone call: your phone number, call time, time zone, your consent to be called, and the titles of your open tasks.</li>
+<li>If you add a private calendar address (Google Calendar, Outlook, iCloud or bCourses): the address, stored encrypted. The calendar itself is held in the server's memory for a few minutes and is not saved.</li>
+<li>If you switch on sync in Settings: a copy of your tasks, courses and calendar entries, so your devices match. Switching it off deletes the copy.</li>
+<li>If you set up the phone calls: your phone number, call times, time zone, your consent to be called, and the titles of your open tasks.</li>
 </ul>
 <p>We keep this until you delete your account. We do not sell it and we do not use it for advertising.</p>
 
@@ -62,9 +64,10 @@ We cannot change, add or delete your events. Events are fetched when you open th
 <h2>Services that receive some of your data</h2>
 <ul>
 <li><strong>Claude (Anthropic):</strong> when you chat with the agent, your last messages and the titles of your open tasks are sent to Claude to write an answer. The server keeps no chat history.</li>
-<li><strong>Voice providers:</strong> phone calls and spoken cues are made with voice services (currently Cartesia and ElevenLabs). They receive the text that is spoken, your phone number for calls, and, if you use voice input, your audio.</li>
-<li><strong>Microsoft Azure:</strong> our server runs there (region West US 3).</li>
+<li><strong>Voice providers:</strong> phone calls and spoken cues are made with voice services (currently Cartesia and Telnyx). They receive the text that is spoken, your phone number for calls, and, if you use voice input, your audio.</li>
+<li><strong>Microsoft Azure:</strong> our server runs there (region Sweden Central).</li>
 <li><strong>Google:</strong> sign-in and calendar access as described above.</li>
+<li><strong>Jitsi (meet.jit.si):</strong> if you open a video room, your camera, microphone and name go to Jitsi, only while the room is open.</li>
 </ul>
 <p>Without an account you get 10 free chat messages a day. A random code made in your browser, not linked to you, counts them.</p>
 
